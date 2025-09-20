@@ -1,0 +1,5 @@
+{
+  "name": "React Video Comment Editor",
+  "description": "An interactive video editor that allows users to upload a video, play it, and add timestamped comments. All comments and the video data are saved to local storage for persistence.",
+  "requestFramePermissions": []
+}
